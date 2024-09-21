@@ -1,8 +1,10 @@
 Welcome to the radEmu wiki! This is a living document where we will be collecting great questions from users. 
 
-### Would be appropriate to perform any sort of abundance filtering prior to running radEmu?
+## Abundance filtering
 
-Practical answer -- we recommend against abundance filtering... but we definitely recommend filtering out chimeras and contaminants according to best practices.
+Q: Would be appropriate to perform any sort of abundance filtering prior to running radEmu?
+
+A: Practical answer -- we recommend against abundance filtering... but we definitely recommend filtering out chimeras and contaminants according to best practices.
 
 One of the reasons why we recommend against abundance filtering is that while restricting to a prespecified subcomposition (e.g., "I only want to look at fold changes in Bifidobacteria") is absolutely fine, restricting to a data-driven subcomposition (via abundance filtering) is a fairly complex conditioning process that radEmu's p-values don't account for. Hence our recommendation against this practice 😊
 
