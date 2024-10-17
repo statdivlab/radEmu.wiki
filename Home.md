@@ -1,5 +1,7 @@
 Welcome to the radEmu wiki! This is a living document where we will be collecting great questions from users. 
 
+# Frequently Asked Questions
+
 ## Interpretation
 
 Q: If I ran radEmu on a dataset of shotgun sequencing "counts" with 1 covariate (control vs treatment), and for a specific bin/otu I get an estimate value of say 6, how can I interpret that?
